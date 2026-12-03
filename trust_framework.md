@@ -512,23 +512,6 @@ Negative tests should include an unapproved service, a revoked or expired creden
 
 A smaller framework may combine administrative functions and use proportionate evidence. It still needs explicit approval, trustworthy publication, effective checks and a means to correct failures. External accreditation is conditional on the chosen model; an accountable compliance decision is part of this minimum baseline.
 
-### Minimum process for a service transaction
-
-The proof-of-address example from [Chapter 2](#a-practical-example) shows the responsibilities in use. An authorised issuer draws on a registry, issues a credential to a wallet, and a public service verifies the credential. Issuance and presentation are separate events; a new identity proofing exercise is not assumed for every presentation.
-
-| **Step** | **Role and required action** | **Result or decision** |
-| --- | --- | --- |
-| 1. Define the request | Relying party: identify the minimum address information and assurance required, its permitted purpose and the acceptable credential profile. | A justified, understandable request to the user. |
-| 2. Establish the holder | Identity provider and issuer: establish or reuse an acceptable identity result and bind the credential request to the intended holder. | Evidence sufficient for issuance under the agreed profile. |
-| 3. Check the source | Registry custodian: supply the authorised address record and relevant provenance. Issuer: check currency, meaning and authority to issue. | An eligible claim or a rejection with a correction route. |
-| 4. Issue the credential | Issuer: create and protect the credential, set validity and applicable status information, and deliver it through the approved issuance process. Wallet: receive and protect it. | A credential the holder can use within its defined scope. |
-| 5. Present the information | Wallet and holder: check the relying party request under the profile and authorise the selected disclosure. Where processing relies on consent, capture valid consent through the agreed service. | A presentation limited to the justified request, with any necessary consent evidence. |
-| 6. Verify and decide | Relying party or its verifier: check issuer authority, proof integrity, validity, required status and holder binding, recipient binding and freshness as applicable. Apply the service’s eligibility rules separately. | An acceptance or rejection with a traceable reason. Valid proof does not automatically establish eligibility. |
-| 7. Sign if required | Signatory and signing service: perform a distinct authorised signing step if the application requires a signature. Relying party: validate it under the adopted policy. | A signature and validation evidence, only where this step is required. |
-| 8. Complete and record | Relying party and relevant operators: deliver the result, retain proportionate evidence, communicate rejection or correction options, and apply access and retention controls. | An accountable service outcome and an accessible remedy. |
-
-Steps 2 to 4 can precede the public service request if the holder already has a suitable credential. The verifier then evaluates that credential at presentation. Consent and eSignature are conditional branches, not compulsory stages of every wallet transaction. A direct registry query can also support a service without a wallet, but source authority, permitted access and reliance checks still need to be defined.
-
 ### The minimum operating test
 
 Before launch, the scheme owner should be able to answer five questions for every in-scope interaction: who is authorised to act, what evidence supports the action, what the recipient must check, who changes or withdraws that authority and what happens when a check fails. Each answer needs a named owner, an implemented procedure and evidence that the procedure works.
@@ -571,7 +554,6 @@ The minimum deliverable is therefore more than a set of connected BBs. It consis
 | **Lessons for the reference architecture** | Separate assessment, certification, registration and transaction verification. Record the service, role, framework version and certification scope. Model how certificate changes affect published status. The contractual treatment of relying parties also shows how obligations can extend to actors outside the certification boundary.                                                                                                                                                                                                 |
 | **Sources and versions**                   | [Trust framework version 1.0](https://www.gov.uk/government/publications/uk-digital-verification-services-trust-framework-1-0), published 9 June 2026. [Certification scheme](https://www.gov.uk/guidance/certification-scheme-for-the-uk-digital-identity-and-attributes-trust-framework), updated 21 September 2026. [Register guidance](https://www.gov.uk/guidance/find-registered-digital-verification-services). [Joining and maintaining registration](https://www.gov.uk/guidance/join-the-digital-verification-services-register). |
 
-## Part 8. Gaps and roadmap
 
 ### Practical tools and further exploration
 
