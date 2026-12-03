@@ -1,0 +1,16 @@
+---
+# Draft values. Confirm the URL, publication URN and owner group against GovStack Records.
+name: Trust Framework
+abstract: >
+  A GovStack reference architecture for establishing and operating the rules, roles,
+  assurance and trust information that support reliance on digital identity,
+  credentials, signatures and seals across organizations.
+url: https://specs.govstack.global/ra/trust-framework
+repository: https://github.com/GovStackWorkingGroup/ra-trust-framework
+urn: govstack:ra:trust-framework
+owner_group: govstack:wg:cfid
+versions:
+  - version: 0.5-draft
+    release_date:
+    short_description: Formats the existing working draft as a single chapter in the GovStack publication structure.
+    latest: true
