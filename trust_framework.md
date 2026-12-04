@@ -57,16 +57,16 @@ status: draft
   - [Minimum process for establishing the trust framework](#minimum-process-for-establishing-the-trust-framework)
   - [Minimum process for a service transaction](#minimum-process-for-a-service-transaction)
   - [The minimum operating test](#the-minimum-operating-test)
+- [Part 8. Case studies]
   - [European Digital Identity Wallet under eIDAS](#european-digital-identity-wallet-under-eidas)
   - [UK digital verification services trust framework](#uk-digital-verification-services-trust-framework)
-- [Part 8. Gaps and roadmap](#part-8-gaps-and-roadmap)
-  - [Practical tools and further exploration](#practical-tools-and-further-exploration)
+
 
 ## Part 0. Front matter and scope
 
 ### Introduction
 
-The **Trust Framework Reference Architecture** describes the arrangement of rules, roles and artefacts a government needs so that digital identities, attestations, signatures and seals can be *relied upon* outside the system that produced them. Like every GovStack Reference Architecture, it is reusable guidance for a class of systems rather than a specification of a product: it does not replace the Identity, Wallet, eSignature, Consent or Registries Building Blocks, but names what must exist *around* them — a legal mandate, accreditation and supervision, published trust status, cryptographic anchors — for their outputs to carry trust across organisational and jurisdictional boundaries. It is described through the four interoperability viewpoints GovStack already uses — **governance** (legal and organisational), **semantic**, **technical** and **infrastructure** — inheriting the GovStack Interoperability Architecture and extending the treatment of Reference Architectures in PAERA chapter 2.
+The **Trust Framework Reference Architecture** describes the arrangement of rules, roles and artefacts a government needs so that digital identities, attestations, signatures and seals can be *relied upon* outside the system that produced them. Like every GovStack Reference Architecture, it is reusable guidance for a class of systems rather than a specification of a product: it does not replace the Identity, Wallet, eSignature, Consent or Registries Building Blocks, but names what must exist *around* them — a legal mandate, accreditation and supervision, published trust status, cryptographic anchors — for their outputs to carry trust across organisational and jurisdictional boundaries. In developing this reference architecture, the working group considered four interoperability viewpoints: governance (legal and organisational), semantic, technical and infrastructure. The [GovStack Interoperability Architecture](https://specs.govstack.global/architecture/4-interoperability-architecture) and [Chapter 2 of the Public Administration Ecosystem Reference Architecture (PAERA)](https://paera.govstack.global/2.-state-of-digital-transformation) informed this work.
 
 #### Goal
 
@@ -146,6 +146,23 @@ Use the following checklist to agree the boundary before drafting detailed parti
 | Accountability and remedy   | Responsibility for errors, loss and misuse; liability arrangements; complaint and dispute routes; and the bodies responsible for decisions.               |
 
 Geography involves more than a country name. Matching technical protocols does not by itself establish recognition between frameworks. Cross-border arrangements should address the basis for acceptance, assurance equivalence, accountability, supervision and the exchange of status information.
+
+### Terminology
+
+| Term | Meaning in this reference architecture |
+| --- | --- |
+| Authoritative source | Entity responsible for maintaining the recognised record for a defined claim. A registry may hold that record. |
+| Credential issuer | Entity authorised to issue a credential containing specified claims. It may obtain those claims from a separate authoritative source. |
+| Holder | Person or entity that holds a credential and can present it. The holder may differ from the credential subject. |
+| Holder binding | Evidence linking a credential or presentation to the holder authorised to use it, as required by the applicable profile. |
+| Wallet provider | Entity responsible for supplying or operating a wallet solution. Credential issuance is a separate role. |
+| Verifier | Entity or service that checks a credential or presentation and reports the result. |
+| Relying party | Entity that uses verified evidence to make a decision. A relying party may perform verification itself or use a separate verifier. |
+| Trust list or trust register | Authoritative publication of participants or services, approved scopes and current status. It may also publish verification information. |
+| Trust anchor | Key or other trusted starting point used to validate cryptographic evidence under the applicable profile. |
+| Level of assurance (LoA) | Defined degree of confidence in a specified process or result under a named scheme. The scheme determines what each level covers. |
+
+See [Actors](#actors) for governance and PKI roles, including the Registration Authority (RA), Certification Authority (CA) and Trust Service Provider (TSP). See the [EUDI Wallet Architecture and Reference Framework](https://eudi.dev/latest/main/03-roles-within-the-eudi-wallet-ecosystem/) for roles specific to that ecosystem.
 
 ## Part 1. Domain reference model
 
@@ -460,6 +477,17 @@ The scheme owner should maintain a risk register linking each harmful outcome to
 | A key or service is compromised                     | Containment, authority to suspend, status publication deadlines and consumer response.                        | Incident procedure, role contacts and an exercised compromise scenario. |
 | A person cannot use or recover a wallet             | Accessible alternatives and recovery checks that preserve the required assurance.                             | User testing, recovery evidence and a functioning support route.        |
 
+### Levels of assurance for credential presentation
+
+For each use case, the framework should state what the relying party needs confidence in and what evidence it will accept. A profile should distinguish how the issuer established the identity or attribute, how the presenter demonstrates their relationship to the credential where required, and how the verifier checks issuer authority, credential integrity, validity and status. Select the required assurance based on the consequences of accepting an invalid claim or the wrong person.
+
+| Presentation setting | What the profile should specify |
+| --- | --- |
+| In person | Which checks the verifier performs on the credential and which checks, if any, a trained attendant performs in person. If the check takes place offline, define the maximum age of cached trust and status information and when verification must be deferred. |
+| Online | How the wallet identifies the requester where required, how the verifier binds the response to the intended request and session, and what proof of holder binding is needed. A link on the same device and a QR code scanned from a second device can both support an online transaction. |
+
+The presentation setting does not assign an assurance level. In-person checks contribute evidence only when the profile defines the procedure and the verifier carries it out. Where a deployment adopts an external assurance scheme, it should name the scheme and version, record which checks its levels cover, and document any equivalence before accepting assurance from another scheme. See [NIST SP 800-63-4](https://pages.nist.gov/800-63-4/sp800-63/dirm/) and [Commission Implementing Regulation (EU) 2015/1502](https://eur-lex.europa.eu/eli/reg_impl/2015/1502/oj) for examples of different approaches.
+
 ### Minimum responsibilities after launch
 
 Trust remains valid only if changes reach the parties whose decisions depend on them. The framework operator coordinates this process, while providers and custodians remain responsible for their own systems. The rulebook must set notification, response and status freshness deadlines rather than leaving them to informal cooperation.
@@ -554,6 +582,23 @@ The minimum deliverable is therefore more than a set of connected BBs. It consis
 | **Lessons for the reference architecture** | Separate assessment, certification, registration and transaction verification. Record the service, role, framework version and certification scope. Model how certificate changes affect published status. The contractual treatment of relying parties also shows how obligations can extend to actors outside the certification boundary.                                                                                                                                                                                                 |
 | **Sources and versions**                   | [Trust framework version 1.0](https://www.gov.uk/government/publications/uk-digital-verification-services-trust-framework-1-0), published 9 June 2026. [Certification scheme](https://www.gov.uk/guidance/certification-scheme-for-the-uk-digital-identity-and-attributes-trust-framework), updated 21 September 2026. [Register guidance](https://www.gov.uk/guidance/find-registered-digital-verification-services). [Joining and maintaining registration](https://www.gov.uk/guidance/join-the-digital-verification-services-register). |
 
+### African Union Interoperability Framework for Digital ID
+
+| **Case study field** | **Description** |
+| --- | --- |
+| **Name and context** | The African Union’s *Interoperability Framework for Digital ID* (February 2022) proposes a common basis for recognising digital proof of legal identity across Member States. |
+| **Purpose and scope** | The proposal would allow people to prove their legal identity when accessing public or private services in another Member State. Member States retain responsibility for their national identity systems. |
+| **Actors and relationships** | Member States endorse authoritative identity sources. An authoritative source may issue a credential itself or mandate another entity to do so. Individuals hold credentials, and relying parties verify them for service decisions. |
+| **Governance and operation** | The proposal calls for shared participation rules, governance arrangements endorsed by Member States, and oversight. The detailed arrangements would need to be agreed by participating states. |
+| **Legal and contractual basis** | The proposal envisages common rules and possible agreements between participants. Implementations need to establish the authority for issuance, recognition, data sharing and redress in each participating jurisdiction. |
+| **Assurance and trust information** | The proposal connects assurance to the authoritative source, the issuance process, and the way a person holds and presents a credential. It also calls for evidence that sources meet minimum participation requirements. |
+| **Capabilities and BB mapping** | **Analytical mapping:** Identity and Registries support national identity evidence. Wallet is one possible way to hold and present the credential. Verification depends on trusted information about issuers and their authority. |
+| **Information and transaction flow** | **Illustrative journey:** an authorised issuer issues an Interoperable Digital Credential for Identity (IDC-ID) based on national identity records. The holder presents it to a service in another participating state. The verifier checks the credential and applies the service’s acceptance rules. |
+| **Privacy and user control** | The proposal calls for minimising the attributes disclosed for a transaction and allowing people to disclose only the information the transaction requires. |
+| **Changes, incidents and continuity** | The proposal calls for incident reporting and access to redress. Implementers should specify who communicates changes to issuer authority or credential status and how verifiers act on those changes. |
+| **Outcomes and limitations** | The publication sets out a proposed framework and a phased roadmap. This case documents the design. Deployment and legal recognition must be established for the participating jurisdictions and services. |
+| **Lessons for the reference architecture** | Cross-border reliance requires a common credential representation, recognised issuer authority and agreed assurance and acceptance rules. Each jurisdiction can retain control over its national identity system. |
+| **Sources and versions** | African Union, [*AU Interoperability Framework for Digital ID*](https://au.int/sites/default/files/documents/43393-doc-AU_Interoperability_framework_for_D_ID_English.pdf), February 2022, especially sections 2 and 3. |
 
 ### Practical tools and further exploration
 
