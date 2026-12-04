@@ -546,6 +546,7 @@ Before launch, the scheme owner should be able to answer five questions for ever
 
 The minimum deliverable is therefore more than a set of connected BBs. It consists of an effective rulebook, assigned roles, versioned service profiles, assessed and admitted participants, verified trust information, tested transactions, and working change and incident procedures.
 
+## Case study
 ### European Digital Identity Wallet under eIDAS
 
 | **Case study field**                       | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
