@@ -1,0 +1,23 @@
+# Terminology of the Trust Framework Reference Architecture.
+#
+# Entry fields:
+#   term:        preferred term
+#   abbreviation: optional
+#   definition:  the definition as used in GovStack
+#   origin:      adopted  - definition quoted unchanged from the source
+#                adapted  - definition based on the source, modified; the note says how
+#                govstack - definition written by GovStack
+#   source:      citation of the source, with clause or section
+#   notes:       optional notes to entry
+#   related:     optional list of related terms in this file
+
+terms:
+
+  - term: trust framework
+    definition: >-
+      legally enforceable set of specifications, rules, and agreements that governs an identity
+      system
+    origin: adopted
+    source: >-
+      ITU-T X.1252, Baseline identity management terms and definitions.
+      https://www.itu.int/rec/T-REC-X.1252

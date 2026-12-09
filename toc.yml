@@ -1,0 +1,13 @@
+---
+toc:
+  introduction:
+    - overview.md
+    - scope.md
+    - references.md
+    - terminology.yml
+  chapters:
+    - reference_architecture.md
+    - governance_model.md
+    - building_blocks.md
+    - case_studies.md
+  resources: []

@@ -1,0 +1,13 @@
+---
+name: Trust Framework
+abstract: Reference architecture for the rules, roles and artefacts a government needs so that digital identities, attestations, signatures and seals can be relied upon outside the system that produced them. It maps those arrangements onto the Identity, Wallet, eSignature, Consent and Registries Building Blocks.
+url: https://specs.govstack.global/ra/trust-framework
+repository: https://github.com/GovStackWorkingGroup/ra-trust-framework
+urn: govstack:ra:trust-framework
+owner_group: govstack:wg:cfid
+versions:
+  - version: 1.0-draft
+    url_suffix: /ra/trust-framework/1.0-draft
+    latest: true
+    release_date:
+    short_description: First draft.

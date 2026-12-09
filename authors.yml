@@ -1,0 +1,6 @@
+---
+# Should only include this version's authors
+authors:
+  - name: Ali González-García
+    roles: [Editor]
+    urn: govstack:person:ali-gonzalez-garcia
