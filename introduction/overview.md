@@ -16,11 +16,10 @@ This document does not intend to be a template for a trust framework. Instead, i
 
 The actual materialisation of a trust framework may take several approaches. In many countries, there are laws that lay the foundations of a trust framework (e.g. eIDAS in EU). It is also entirely possible to establish a trust framework based on contractual agreements between the participants.
 
-There is a separate document on [Trust Framework Requirements in Identity Management and Related Systems](https://govstack-global.atlassian.net/wiki/spaces/GH/pages/2173501444/Trust+Framework+Requirements+in+Identity+Management+and+Related+Systems). 
+There is a separate document on [Trust Framework Requirements in Identity Management and Related Systems](https://govstack-global.atlassian.net/wiki/spaces/GH/pages/2173501444).
 
 ## Audience
 
 The primary audience is organisations deploying GovStack Cross-Functional ID Building Blocks. The document also supports public authorities responsible for digital identity policy, governance and supervisory bodies, system operators, and organisations acting as identity providers, issuers, wallet providers, trust service providers or relying parties.
 
 Architects, legal and policy specialists, security and privacy teams, and assurance professionals can use the document as a shared basis for design decisions. Users are also central to the framework: its rules should make clear how their interests, rights and routes to redress are addressed, even when they are not parties to a participation agreement.
-

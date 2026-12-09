@@ -6,8 +6,10 @@ toc:
     - references.md
     - terminology.yml
   chapters:
-    - reference_architecture.md
-    - governance_model.md
-    - building_blocks.md
-    - case_studies.md
+    - Framework design and governance:
+        - reference_architecture.md
+        - governance_model.md
+    - Building Blocks and case studies:
+        - building_blocks.md
+        - case_studies.md
   resources: []

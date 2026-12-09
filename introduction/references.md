@@ -13,6 +13,7 @@ Sources cited in a single chapter are listed at the end of that chapter.
 - eSignature Building Block, `govstack:spec:bb:esignature`. <https://specs.govstack.global/bb-esignature/>
 - Consent Building Block, `govstack:spec:bb:consent`. <https://specs.govstack.global/bb-consent/>
 - Digital Registries Building Block, `govstack:spec:bb:digital-registries`. <https://specs.govstack.global/bb-digital-registries/>
+- Information Mediator Building Block. <https://specs.govstack.global/information-mediator>
 - Trust Framework Requirements in Identity Management and Related Systems. <https://govstack-global.atlassian.net/wiki/spaces/GH/pages/2173501444/Trust+Framework+Requirements+in+Identity+Management+and+Related+Systems>
 
 ## Standards and regulation
