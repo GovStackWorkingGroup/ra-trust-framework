@@ -1,0 +1,22 @@
+name: GitBook build check
+
+on:
+  push:
+    branches: [gitbook]
+  pull_request:
+    branches: [gitbook]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Verify spec/ matches the sources and has no broken links
+        run: python3 scripts/build_gitbook.py --check
