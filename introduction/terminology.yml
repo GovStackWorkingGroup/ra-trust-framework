@@ -1,15 +1,9 @@
 # Terminology of the Trust Framework Reference Architecture.
 #
-# Entry fields:
-#   term:        preferred term
-#   abbreviation: optional
-#   definition:  the definition as used in GovStack
-#   origin:      adopted  - definition quoted unchanged from the source
-#                adapted  - definition based on the source, modified; the note says how
-#                govstack - definition written by GovStack
-#   source:      citation of the source, with clause or section
-#   notes:       optional notes to entry
-#   related:     optional list of related terms in this file
+# Shared terms such as Building Block and credential are defined in the GovStack
+# Architecture and ID-Related BB Common Terminology:
+# https://specs.govstack.global/architecture/2-common-terminology
+# https://specs.govstack.global/identity/3-terminology/id-related-bb-common-terminology
 
 terms:
 
@@ -21,3 +15,186 @@ terms:
     source: >-
       ITU-T X.1252, Baseline identity management terms and definitions.
       https://www.itu.int/rec/T-REC-X.1252
+
+  - term: rulebook
+    definition: >-
+      set of rules governing participation, operation and permitted reliance within a trust
+      framework
+    origin: govstack
+    source: chapters/governance_model.md, Governance Model
+    related: [trust framework, participation agreement]
+
+  - term: participation agreement
+    definition: >-
+      agreement through which a participant accepts the framework rules and obligations
+      applicable to its role
+    origin: govstack
+    source: chapters/governance_model.md, Contractual model
+    notes:
+      - A framework based on legislation can establish some obligations directly in law.
+    related: [rulebook, participant approval]
+
+  - term: trust framework authority
+    definition: >-
+      body responsible for the framework rules and for the decisions assigned to it by the
+      governing instrument
+    origin: govstack
+    source: chapters/governance_model.md, Actors
+    notes:
+      - The governance chapter also uses the designation scheme owner.
+      - >-
+        The authority can appoint a framework operator to run shared services and administer
+        processes.
+    related: [framework operator, rulebook]
+
+  - term: framework operator
+    definition: >-
+      organisation responsible for the day-to-day operation of shared framework services and
+      administration of participant processes
+    origin: govstack
+    source: chapters/governance_model.md, Actors
+    related: [trust framework authority, trust register operator]
+
+  - term: participant approval
+    definition: >-
+      decision by an authorised body admitting an organisation to the framework for one or more
+      specified roles
+    origin: govstack
+    source: chapters/building_blocks.md, Minimum process for establishing the trust framework
+    related: [service approval, conformity assessment]
+
+  - term: service approval
+    definition: >-
+      decision by an authorised body permitting a participant to operate a specified service
+      within an approved scope
+    origin: govstack
+    source: chapters/building_blocks.md, Where the Building Blocks intersect
+    notes:
+      - >-
+        The framework can record separately whether a service is approved, whether its status
+        is published and whether the service is operational.
+    related: [participant approval, service profile, trust list]
+
+  - term: service profile
+    definition: >-
+      versioned description of the scope, permitted uses, data, interfaces, assurance and
+      acceptance conditions for a service
+    origin: govstack
+    source: chapters/building_blocks.md, A common foundation for every Building Block
+    related: [service approval, status freshness]
+
+  - term: sector profile
+    definition: >-
+      set of rules or technical choices that extends a common trust framework for a
+      particular sector or use
+    origin: govstack
+    source: chapters/reference_architecture.md, A common core with controlled profiles
+    related: [trust framework, service profile]
+
+  - term: conformity assessment
+    definition: >-
+      evaluation of evidence to determine whether a participant, product or service meets
+      specified criteria
+    origin: govstack
+    source: chapters/governance_model.md, Accreditation or certification as an assurance layer
+    notes:
+      - An assessment result can inform an admission decision.
+    related: [conformity assessment body, certification, participant approval]
+
+  - term: conformity assessment body
+    abbreviation: CAB
+    definition: >-
+      organisation that conducts conformity assessment within a defined scope
+    origin: govstack
+    source: chapters/case_studies.md, UK digital verification services trust framework
+    related: [conformity assessment, accreditation]
+
+  - term: accreditation
+    definition: >-
+      formal recognition of a body's or service provider's competence to carry out
+      specified activities under a defined scheme
+    origin: govstack
+    source: chapters/governance_model.md, Accreditation or certification as an assurance layer
+    notes:
+      - >-
+        The UK case applies accreditation to conformity assessment bodies. The Australian
+        example uses accreditation for providers. The scheme determines who can be accredited
+        and for which activities.
+    related: [conformity assessment body, certification]
+
+  - term: certification
+    definition: >-
+      formal attestation by a certification body that a product, service or participant
+      meets specified criteria within a defined scope
+    origin: govstack
+    source: chapters/governance_model.md, Accreditation or certification as an assurance layer
+    notes:
+      - A framework can use certification as evidence in a separate approval decision.
+    related: [conformity assessment, service approval, trust mark]
+
+  - term: trust mark
+    definition: >-
+      designation or symbol issued under framework rules to communicate a specified status
+      or assurance claim
+    origin: govstack
+    source: chapters/governance_model.md, Accreditation or certification as an assurance layer
+    related: [certification, trust list]
+
+  - term: trust list
+    definition: >-
+      authenticated source of information about the identity, approved scope and status of
+      participants or services for a defined purpose
+    origin: govstack
+    source: chapters/governance_model.md, Trust list
+    notes:
+      - >-
+        Its legal effect comes from the governing instrument. Participant and service
+        status answer different questions from the validity of a credential or certificate.
+    related: [service approval, trust register operator, trust anchor]
+
+  - term: trust register operator
+    definition: >-
+      organisation responsible for publishing and maintaining authoritative trust-list
+      information based on framework decisions
+    origin: govstack
+    source: chapters/governance_model.md, Actors
+    related: [trust list, framework operator]
+
+  - term: trust anchor
+    definition: >-
+      trusted public key and associated information established independently and used as
+      the starting point for verifying cryptographic evidence
+    origin: adapted
+    source: >-
+      RFC 5280, section 6.1.1(d), Trust Anchor Information, and
+      chapters/building_blocks.md, Where the Building Blocks intersect.
+      https://www.rfc-editor.org/rfc/rfc5280#section-6.1.1
+    notes:
+      - >-
+        The definition generalises the RFC's certification-path validation input to
+        also cover verification of signed trust information.
+    related: [trust list]
+
+  - term: status freshness
+    definition: >-
+      degree to which published status information is current enough to support a decision
+      under the applicable service profile
+    origin: govstack
+    source: chapters/building_blocks.md, Minimum responsibilities after launch
+    related: [trust list, service profile]
+
+  - term: relying party
+    abbreviation: RP
+    definition: >-
+      entity that uses presented or asserted evidence as a basis for a decision in a
+      particular transaction or service context
+    origin: adapted
+    source: >-
+      ITU-T X.1252, clause 6.76, and chapters/governance_model.md, Actors.
+      https://www.itu.int/rec/T-REC-X.1252
+    notes:
+      - >-
+        The definition extends the ITU-T identity context to cover credentials, assertions
+        and signed documents. A relying party can delegate verification and retain responsibility
+        for its service decision.
+    related: [service profile]
