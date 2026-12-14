@@ -27,7 +27,7 @@ These foundations can use shared infrastructure. The implementation should ident
 
 ### 4.2.1 Identity
 
-The Identity BB supports foundational identity functions for natural persons, including enrolment, identity lifecycle management, authentication and authorised verification. Its specification distinguishes these functions from issuing verifiable credentials through the Wallet BB. ([GovStack Identity reference](../introduction/references.md#govstack))
+The Identity BB supports foundational identity functions for natural persons, including enrolment, identity lifecycle management, authentication and authorised verification. Its specification distinguishes these functions from issuing verifiable credentials through the Wallet BB. [\[34\]](../resources/references.md#r34)
 
 **Minimum operating needs.** The identity provider needs accepted evidence sources, proofing and enrolment procedures, rules for identifiers and duplicate resolution, and an assurance profile. It also needs secure authenticator management, recovery, suspension and revocation procedures, controlled partner access, and an accountable route for correcting identity records.
 
@@ -37,7 +37,7 @@ The Identity BB supports foundational identity functions for natural persons, in
 
 ### 4.2.2 Wallet
 
-The Wallet BB concerns digital credential services. Its operation involves distinct issuer, holder and verifier functions; the provider of the holder’s wallet does not automatically become the issuer of every credential it contains. ([GovStack Wallet reference](../introduction/references.md#govstack))
+The Wallet BB concerns digital credential services. Its operation involves distinct issuer, holder and verifier functions; the provider of the holder’s wallet does not automatically become the issuer of every credential it contains. [\[35\]](../resources/references.md#r35)
 
 **Minimum operating needs.** The ecosystem needs authorised issuers, defined credential meanings and formats, compatible issuance and presentation interfaces, and a way to establish the relevant parties’ authority and keys. The holder’s wallet needs protected storage, control over presentations, and lifecycle arrangements for device loss, recovery and migration. Holder binding, validity and status checks must follow the selected credential profile.
 
@@ -47,7 +47,7 @@ The Wallet BB concerns digital credential services. Its operation involves disti
 
 ### 4.2.3 eSignature
 
-The eSignature BB provides capabilities for creating and validating electronic signatures and associated trust services. Certificate management, protected signing operations and validation are relevant parts of its specification. ([GovStack eSignature reference](../introduction/references.md#govstack))
+The eSignature BB provides capabilities for creating and validating electronic signatures and associated trust services. Certificate management, protected signing operations and validation are relevant parts of its specification. [\[36\]](../resources/references.md#r36)
 
 **Minimum operating needs.** The implementation needs a defined signature or seal profile, an accepted basis for binding a person or organisation to signing authority, protected signing keys, and controlled activation of signing. Where certificates are used, it needs the applicable registration, certification and certificate status services. Validation must apply the selected trust policy. Trusted timestamps and preservation services are required where the profile or intended evidential use calls for them.
 
@@ -57,7 +57,7 @@ The eSignature BB provides capabilities for creating and validating electronic s
 
 ### 4.2.4 Consent
 
-The Consent BB supports the management of data policies and agreements, consent requests, capture, withdrawal, queries and audit records. ([GovStack Consent reference](../introduction/references.md#govstack)) The framework must first establish which processing activities actually rely on consent and which have another applicable basis.
+The Consent BB supports the management of data policies and agreements, consent requests, capture, withdrawal, queries and audit records. [\[37\]](../resources/references.md#r37) The framework must first establish which processing activities actually rely on consent and which have another applicable basis. For one example, see Articles 6 and 7 of the GDPR. [\[38\]](../resources/references.md#r38)
 
 **Minimum operating needs.** Where consent applies, the service needs an identified consenter, a clear purpose, the relevant data and parties, the policy version, and an effective means to give, refuse and withdraw consent. It needs to communicate changes to the systems that use the data. Where representation is supported, the implementation must also establish the representative’s authority; it should not assume the BB supplies that authority.
 
@@ -67,7 +67,7 @@ The Consent BB supports the management of data policies and agreements, consent 
 
 ### 4.2.5 Registries
 
-The Registries BB provides capabilities for maintaining and accessing structured records. Its specification is evolving, so implementations must explicitly select their version and separate registry capabilities from related registration and workflow functions. ([GovStack Digital Registries reference](../introduction/references.md#govstack))
+The Registries BB provides capabilities for maintaining and accessing structured records. Its specification is evolving, so implementations must explicitly select their version and separate registry capabilities from related registration and workflow functions. [\[39\]](../resources/references.md#r39)
 
 **Minimum operating needs.** A registry needs a custodian, a defined subject and schema, accepted sources, and rules for creating, changing, correcting and accessing records. Provenance, record versions, quality controls, access decisions, recovery and change histories must be available at the level needed by the service. The framework must establish whether, and for which claims, the registry is authoritative.
 
@@ -77,7 +77,7 @@ The Registries BB provides capabilities for maintaining and accessing structured
 
 ### 4.2.6 Note on Information Mediator Building Block
 
-The Information Mediator Building Block (IM BB) can support exchanges between participating services through controlled service access, discovery and exchange records. For example, it may support an issuer retrieving attributes from an authoritative registry or a service receiving notifications of relevant status changes. These capabilities help implement decisions about which systems may communicate and provide evidence of their exchanges. Its role concerns communication between applications and services, rather than interactions between users and their wallets or other user-facing applications.
+The Information Mediator Building Block (IM BB) can support exchanges between participating services through controlled service access, discovery and exchange records. For example, it may support an issuer retrieving attributes from an authoritative registry or a service receiving notifications of relevant status changes. These capabilities help implement decisions about which systems may communicate and provide evidence of their exchanges. Its role concerns communication between applications and services, rather than interactions between users and their wallets or other user-facing applications. [\[40\]](../resources/references.md#r40)
 
 Where an implementation uses the IM, the trust framework should identify the responsible operator and the applicable participation, access, evidence and incident-management obligations. It should also define how framework decisions about admission, suspension or withdrawal affect service permissions, who implements those changes and how quickly they must take effect. Exchange records may support audit and dispute resolution whereas the framework should establish their retention, permitted use and evidential significance.
 
@@ -106,7 +106,7 @@ The last row is a shared framework function, not a requirement that every deploy
 
 Each implemented handoff needs an agreed meaning for the data, a versioned interface, permitted purposes, authenticated participants, freshness limits and an error response. The profile must also say how corrections and status changes propagate. An unchanged API can still produce an unsafe result if the parties interpret an attribute or assurance level differently.
 
-Trust anchors must be established through an authenticated provisioning or verification process. A directory cannot establish its own authority simply by listing its own key. Availability rules should state whether cached status is acceptable, for how long, and when a transaction must stop or enter an authorised alternative process. These choices should reflect the use case and privacy requirements; universal live queries are not assumed.
+Trust anchors must be established through an authenticated provisioning or verification process. A directory cannot establish its own authority simply by listing its own key. Availability rules should state whether cached status is acceptable, for how long, and when a transaction must stop or enter an authorised alternative process. These choices should reflect the use case and privacy requirements; universal live queries are not assumed. [\[5\]](../resources/references.md#r05) [\[41\]](../resources/references.md#r41)
 
 ## 4.4 The bigger picture
 
@@ -124,7 +124,7 @@ The lower layer shows operational relationships:
 
 - **Identity** establishes who a person is and provides identity assurance.
 
-- **The credential issuer** uses relevant attributes to issue credentials to the wallet.
+- **The credential issuer** uses relevant attributes to issue credentials to the wallet. [\[42\]](../resources/references.md#r42)
 
 - **Wallet** supports holding and presenting credentials, alongside verification functions.
 
@@ -185,7 +185,7 @@ Trust remains valid only if changes reach the parties whose decisions depend on 
 | Participant suspension or exit | Decision maker records the affected scope and effective time. Operator and register operator disable or update services as required, notify affected parties and maintain necessary historical evidence and continuity arrangements. |
 | Scheduled review or material change | Scheme owner and assessment function review continued compliance. Providers report significant changes. Operator coordinates version transitions, testing and updates before changed services are accepted. |
 
-A change in current service status does not by itself answer whether an earlier signature or transaction remains valid. The relevant policy must distinguish present permission to operate from historical evidence and validation at the relevant time. Status history and retention arrangements therefore form part of the operational design.
+A change in current service status does not by itself answer whether an earlier signature or transaction remains valid. The relevant policy must distinguish present permission to operate from historical evidence and validation at the relevant time. Status history and retention arrangements therefore form part of the operational design. For certificate-based examples, see the revocation and validation provisions in RFC 5280 and the qualified-signature validation provisions in eIDAS. [\[5\]](../resources/references.md#r05) [\[9\]](../resources/references.md#r09)
 
 ## 4.8 The minimum operating test
 

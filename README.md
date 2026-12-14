@@ -11,9 +11,9 @@ The publication is compiled following the [GovStack Process](https://github.com/
 ├── .github/        CODEOWNERS
 ├── ADR/            decision records of the Working Group
 ├── assets/         images used by the pages
-├── introduction/   overview, scope, references and terminology
+├── introduction/   overview, scope and terminology
 ├── chapters/       the body of the publication
-├── resources/      supporting material
+├── resources/      supporting material and the references appendix
 ├── metadata.yml    what the publication is
 ├── authors.yml     who wrote this version
 └── toc.yml         which pages are rendered, and in which order

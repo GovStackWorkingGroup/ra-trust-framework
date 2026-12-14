@@ -2,8 +2,8 @@
 #
 # Shared terms such as Building Block and credential are defined in the GovStack
 # Architecture and ID-Related BB Common Terminology:
-# https://specs.govstack.global/architecture/2-common-terminology
-# https://specs.govstack.global/identity/3-terminology/id-related-bb-common-terminology
+# See GovStack Architecture [1] and ID-Related BB Common Terminology [50]
+# in the References appendix.
 
 terms:
 
@@ -14,7 +14,7 @@ terms:
     origin: adopted
     source: >-
       ITU-T X.1252, Baseline identity management terms and definitions.
-      https://www.itu.int/rec/T-REC-X.1252
+      See References [3].
 
   - term: rulebook
     definition: >-
@@ -168,7 +168,7 @@ terms:
     source: >-
       RFC 5280, section 6.1.1(d), Trust Anchor Information, and
       chapters/building_blocks.md, Where the Building Blocks intersect.
-      https://www.rfc-editor.org/rfc/rfc5280#section-6.1.1
+      See References [5].
     notes:
       - >-
         The definition generalises the RFC's certification-path validation input to
@@ -191,7 +191,7 @@ terms:
     origin: adapted
     source: >-
       ITU-T X.1252, clause 6.76, and chapters/governance_model.md, Actors.
-      https://www.itu.int/rec/T-REC-X.1252
+      See References [3].
     notes:
       - >-
         The definition extends the ITU-T identity context to cover credentials, assertions

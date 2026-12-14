@@ -3,7 +3,6 @@ toc:
   introduction:
     - overview.md
     - scope.md
-    - references.md
     - terminology.yml
   chapters:
     - Framework design and governance:
@@ -12,4 +11,5 @@ toc:
     - Building Blocks and case studies:
         - building_blocks.md
         - case_studies.md
-  resources: []
+  resources:
+    - references.md

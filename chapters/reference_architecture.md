@@ -56,11 +56,11 @@ Use the following checklist to agree the boundary before drafting detailed parti
 | Assurance and reliance | Required evidence and assurance for each use, validity and status checks, and the limits of permitted reliance. |
 | Accountability and remedy | Responsibility for errors, loss and misuse; liability arrangements; complaint and dispute routes; and the bodies responsible for decisions. |
 
-Geography involves more than a country name. Matching technical protocols does not by itself establish recognition between frameworks. Cross-border arrangements should address the basis for acceptance, assurance equivalence, accountability, supervision and the exchange of status information.
+Geography involves more than a country name. Matching technical protocols does not by itself establish recognition between frameworks. Cross-border arrangements should address the basis for acceptance, assurance equivalence, accountability, supervision and the exchange of status information. [\[6\]](../resources/references.md#r06) [\[7\]](../resources/references.md#r07)
 
 ### Assess risks and select proportionate controls
 
-Assess risk across the service and its participants. Consider what happens if an identity is wrongly established, a source record is inaccurate, an approved issuer exceeds its authority, a verifier requests excessive data, a wallet is compromised or a status change arrives too late. Include exclusion, surveillance, misuse of legitimate access and loss of service, alongside fraud and technical compromise.
+Assess risk across the service and its participants. Consider what happens if an identity is wrongly established, a source record is inaccurate, an approved issuer exceeds its authority, a verifier requests excessive data, a wallet is compromised or a status change arrives too late. Include exclusion, surveillance, misuse of legitimate access and loss of service, alongside fraud and technical compromise. [\[8\]](../resources/references.md#r08)
 
 The scheme owner should maintain a risk register linking each harmful outcome to affected people and organisations, likelihood and impact, a risk owner, preventive and corrective controls, evidence of effectiveness and residual risk. Providers and relying parties contribute their service risks; the scheme owner determines how shared risks are accepted and escalated. Record who may accept residual risk and when reassessment is required.
 
@@ -95,6 +95,6 @@ Governance needs a sustainable operating model, but the architecture does not pr
 
 ## 2.7 Illustration from eIDAS
 
-The EU eIDAS framework illustrates how related provisions can address different parts of the model. In Regulation (EU) No 910/2014, as amended, Articles 1 and 2 establish subject matter and scope; Article 5b addresses wallet relying-party registration; Articles 5c and 20 address wallet certification and supervision of qualified trust service providers; Article 22 addresses trusted lists; and Articles 46a and 46b establish supervisory arrangements. ([Consolidated eIDAS text](https://eur-lex.europa.eu/eli/reg/2014/910/2024-10-18/eng))
+The EU eIDAS framework illustrates how related provisions can address different parts of the model. In Regulation (EU) No 910/2014, as amended, Articles 1 and 2 establish subject matter and scope; Article 5b addresses wallet relying-party registration; Articles 5c and 20 address wallet certification and supervision of qualified trust service providers; Article 22 addresses trusted lists; and Articles 46a and 46b establish supervisory arrangements. [\[9\]](../resources/references.md#r09)
 
 This is an illustration of how to locate framework elements, not a complete implementation checklist. A case study should also identify relevant implementing acts and technical specifications, their versions and their application dates. The EU categories and institutional arrangements do not become universal requirements of this reference architecture.
